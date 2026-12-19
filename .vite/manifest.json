@@ -1,0 +1,50 @@
+{
+  "_client-CdyNPUbm.js": {
+    "file": "assets/client-CdyNPUbm.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/app-C93eZYO8.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "_client-CdyNPUbm.js",
+      "_client-CdyNPUbm.js"
+    ],
+    "css": [
+      "assets/app-IjWcbIpL.css"
+    ],
+    "assets": [
+      "assets/profile_picture_linkedin-BHjRlsOH.webp",
+      "assets/WSJPanel-DTjIm_cm.webp",
+      "assets/TSIAConference-DFjpEjWN.webp",
+      "assets/AI Assisted Cricket Team Selection-BBIdDDF1.webp",
+      "assets/AIPHyperauto-BrLFZH1W.webp"
+    ]
+  },
+  "src/assets/AI Assisted Cricket Team Selection.webp": {
+    "file": "assets/AI Assisted Cricket Team Selection-BBIdDDF1.webp",
+    "src": "src/assets/AI Assisted Cricket Team Selection.webp"
+  },
+  "src/assets/AIPHyperauto.webp": {
+    "file": "assets/AIPHyperauto-BrLFZH1W.webp",
+    "src": "src/assets/AIPHyperauto.webp"
+  },
+  "src/assets/TSIAConference.webp": {
+    "file": "assets/TSIAConference-DFjpEjWN.webp",
+    "src": "src/assets/TSIAConference.webp"
+  },
+  "src/assets/WSJPanel.webp": {
+    "file": "assets/WSJPanel-DTjIm_cm.webp",
+    "src": "src/assets/WSJPanel.webp"
+  },
+  "src/assets/profile_picture_linkedin.webp": {
+    "file": "assets/profile_picture_linkedin-BHjRlsOH.webp",
+    "src": "src/assets/profile_picture_linkedin.webp"
+  }
+}
